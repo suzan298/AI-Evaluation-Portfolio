@@ -1,0 +1,51 @@
+﻿id,text,labels,summary
+1,"My order was supposed to arrive yesterday, but it hasn't arrived yet.",Delivery,The customer reports that their order has not arrived on time.
+2,The headphones I received are broken.,Product Quality,The customer received broken headphones.
+3,I want a refund because I received the wrong item.,Refund|Order Accuracy,The customer received the wrong item and requests a refund.
+4,I can't access my account even though my password is correct.,Technical Issue,The customer cannot access their account despite using the correct password.
+5,The support agent was rude and refused to help me.,Customer Service,The customer reports that the support agent was rude and refused to help.
+6,"My order arrived two days late, and the box was damaged.",Delivery,The customer reports a late delivery and a damaged box.
+7,"I ordered a blue shirt, but I received a red one.",Order Accuracy,The customer ordered a blue shirt but received a red one.
+8,The app keeps crashing when I try to pay.,Technical Issue,The customer reports that the app keeps crashing during payment.
+9,"The support agent was very helpful, and I received my refund today.",Customer Service|Refund,The customer praises the helpful support agent and confirms receiving a refund.
+10,"I received the wrong item. I contacted support, but nobody replied.",Order Accuracy|Customer Service,The customer received the wrong item and reports that support did not reply.
+11,"My order is a week late, and I want my money back.",Delivery|Refund,The customer reports a week-long delivery delay and requests a refund.
+12,"I received a damaged laptop, and the support agent refused to help me.",Product Quality|Customer Service,The customer received a damaged laptop and reports that the support agent refused to help.
+13,"I ordered two bags, but I only received one.",Order Accuracy,The customer ordered two bags but received only one.
+14,"The website won't let me complete my payment. I contacted support, and they were very helpful.",Technical Issue|Customer Service,The customer reports a website payment issue and praises the helpful support team.
+15,"I received my refund today, but the amount was incorrect.",Refund,The customer received a refund but reports that the amount was incorrect.
+16,"My order arrived on time, but the screen was broken.",Product Quality,The customer reports that the screen was broken.
+17,"I requested a refund yesterday, but I haven't received it yet.",Refund,The customer requested a refund but has not received it yet.
+18,"The payment page is not loading, and the support team is ignoring my messages.",Technical Issue|Customer Service,The customer reports that the payment page is not loading and support is ignoring their messages.
+19,"I ordered a medium jacket, but I received a small one.",Order Accuracy,The customer ordered a medium jacket but received a small one.
+20,"My package arrived late, and the items inside were damaged. I want a refund.",Delivery|Product Quality|Refund,The customer received a late package containing damaged items and requests a refund.
+21,My parcel is still at the sorting center and is two days overdue.,Delivery,The customer reports that their parcel is two days overdue.
+22,The new kettle stopped working after one use.,Product Quality,The customer reports that the kettle stopped working after one use.
+23,Please return the payment to my card.,Refund,The customer requests that the payment be returned to their card.
+24,The password reset link on your website is broken.,Technical Issue,The customer reports that the password reset link is broken.
+25,The support representative answered all my questions politely.,Customer Service,The customer praises the support representative for answering their questions politely.
+26,I ordered three notebooks but received only two.,Order Accuracy,The customer ordered three notebooks but received only two.
+27,"The delivery was scheduled for Monday, but it arrived on Thursday.",Delivery,The customer reports that the delivery arrived three days after the scheduled date.
+28,"The mug has a crack in it, and I would like my money back.",Product Quality|Refund,The customer received a cracked mug and requests a refund.
+29,The checkout button does nothing when I tap it.,Technical Issue,The customer reports that the checkout button does not respond.
+30,I asked the support team for help and they never answered.,Customer Service,The customer reports that the support team did not answer their request.
+31,I ordered a black bag and got a brown one instead.,Order Accuracy,The customer ordered a black bag but received a brown one.
+32,Has my refund been processed yet?,Refund,The customer asks about the status of their refund.
+33,The delivery driver could not find my address and my order was returned.,Delivery,The customer reports that the order was returned because the driver could not find the address.
+34,The shoes arrived with torn seams.,Product Quality,The customer reports that the shoes arrived with torn seams.
+35,The app freezes whenever I open my order history.,Technical Issue,The customer reports that the app freezes when opening order history.
+36,Your support agent was rude when I asked about my refund.,Customer Service|Refund,The customer reports that the support agent was rude when asked about a refund.
+37,"I received a full refund this morning, thank you.",Refund,The customer confirms receiving a full refund.
+38,"I ordered a set of four plates, but only three were in the box.",Order Accuracy,The customer ordered four plates but received only three.
+39,"My delivery was delayed, but the support agent was very helpful.",Delivery|Customer Service,The customer reports a delivery delay and praises the helpful support agent.
+40,The headphones arrived broken and the app will not let me submit a refund request.,Product Quality|Technical Issue|Refund,The customer received broken headphones and cannot submit a refund request in the app.
+41,The tracking page on your website keeps showing an error.,Technical Issue,The customer reports an error on the tracking page.
+42,I ordered a large sweater but received an extra-large one. I want a refund.,Order Accuracy|Refund,The customer received an extra-large sweater instead of a large and requests a refund.
+43,My order was due yesterday and has not arrived. Support has not replied to me.,Delivery|Customer Service,The customer reports an overdue order and no response from support.
+44,The blender arrived with a broken lid.,Product Quality,The customer reports that the blender has a broken lid.
+45,The support team resolved my issue quickly and kindly.,Customer Service,The customer praises the support team for resolving the issue quickly and kindly.
+46,I was refunded twice and need help correcting the refund amount.,Refund,The customer reports receiving two refunds and requests help correcting the amount.
+47,The delivery arrived late and I received the wrong color.,Delivery|Order Accuracy,The customer reports a late delivery and receiving the wrong color.
+48,I cannot sign in because the website keeps displaying an error.,Technical Issue,The customer cannot sign in because the website displays an error.
+49,The support agent refused to process my refund request.,Customer Service|Refund,The customer reports that the support agent refused to process their refund request.
+50,"The item is defective, and I received the wrong size as well.",Product Quality|Order Accuracy,The customer reports that the item is defective and that they received the wrong size.
